@@ -1,8 +1,8 @@
-Gerenciador de Tarefas
+Gerenciador de Tarefas:
 
 Um projeto desenvolvido em Python com o objetivo de praticar conceitos fundamentais de programação por meio da criação de uma aplicação simples para gerenciamento de tarefas.
 
-Objetivo do projeto
+Objetivo do projeto:
 
 O objetivo deste projeto é desenvolver uma aplicação de linha de comando que permita ao usuário:
 

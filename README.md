@@ -13,7 +13,8 @@ Interagir com o programa por meio de um menu de opções.
 
 Além de criar uma ferramenta simples e funcional, o projeto foi desenvolvido como parte dos meus estudos em programação e tem como principal objetivo transformar conhecimentos teóricos em prática.
 
-Tecnologias utilizadas
+Tecnologias utilizadas:
+
 Python 3
 Listas e estruturas de dados
 Funções
